@@ -105,9 +105,9 @@ Edit `src/data/bio.json`:
 ```json
 {
   "dateRange": "Since Apr. '24",
-  "role": "Research Engineer",
-  "organization": "Meta AI Research",
-  "location": "Menlo Park, California, USA",
+  "role": "Senior Scientist",
+  "organization": "Stanford University",
+  "location": "San Francisco Bay Area, California, USA",
   "current": true  // Optional - adds highlight ring
 }
 ```
