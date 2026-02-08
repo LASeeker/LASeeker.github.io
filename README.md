@@ -1,4 +1,4 @@
-# Personal Website - Volker Seeker
+# Personal Website - Luise Seeker
 
 A modern, single-page personal website built with [Astro](https://astro.build) and [Tailwind CSS](https://tailwindcss.com).
 
@@ -8,7 +8,7 @@ A modern, single-page personal website built with [Astro](https://astro.build) a
 - Responsive mobile-first layout
 - Dark mode with system preference detection
 - Smooth scrolling navigation
-- Publication cards with award badges
+- Publication cards with links to papers
 - Timeline-style career bio
 
 ## Project Structure
@@ -82,17 +82,15 @@ Edit `src/data/publications.json` to add, update, or remove publications:
 {
   "id": "unique_id",
   "title": "Paper Title",
-  "authors": ["Author 1", "Author 2", "V. Seeker"],
-  "venue": "CGO",
-  "venueFullName": "IEEE/ACM International Symposium on Code Generation and Optimization",
+  "authors": ["Author 1", "Author 2", "L.A. Seeker"],
+  "venue": "Nature",
+  "venueFullName": "Nature Communications",
   "year": 2024,
-  "award": "Best Paper Award",  // Optional - remove if no award
   "links": {
     "pdf": "/files/papers/paper.pdf",       // Local PDF
-    "preprint": "/files/papers/preprint.pdf",
+    "doi": "https://doi.org/...",
+    "biorxiv": "https://www.biorxiv.org/...",
     "arxiv": "https://arxiv.org/abs/...",
-    "ieee": "https://ieeexplore.ieee.org/...",
-    "acm": "https://dl.acm.org/...",
     "slides": "/files/talks/slides.pdf"
   }
 }
@@ -133,7 +131,7 @@ Edit `src/data/social-links.json`:
 ```json
 {
   "platform": "github",  // github, linkedin, scholar, orcid
-  "url": "https://github.com/vsee",
+  "url": "https://github.com/LASeeker",
   "label": "GitHub"
 }
 ```

@@ -1,83 +1,219 @@
 [
   {
-    "id": "2025_arxiv_cwm",
-    "title": "CWM: An Open-Weights LLM for Research on Code Generation with World Models",
-    "authors": ["FAIR CodeGen", "J. Copet", "Q. Carbonneaux", "G. Cohen", "J. Gehring", "J. Kahn", "J. Kossen", "F. Kreuk", "V. Seeker", "et al."],
-    "venue": "arXiv",
-    "venueFullName": "arXiv preprint",
+    "id": "2025_wellbeing_chapter",
+    "title": "Book chapter on biological ageing in 'Indicators of animal well-being: Guidelines for valid use'",
+    "authors": ["M. Bateson", "L.A. Seeker"],
+    "venue": "Book Chapter",
+    "venueFullName": "In preparation. Scheduled publication: 2026",
+    "year": 2025,
+    "links": {}
+  },
+  {
+    "id": "2025_anndict",
+    "title": "Benchmarking cell type and gene set annotation by large language models with AnnDictionary",
+    "authors": ["G. Crowley", "Tabula Sapiens Consortium", "S.R. Quake"],
+    "venue": "Nature Communications",
+    "venueFullName": "Nature Communications",
     "year": 2025,
     "links": {
-      "arxiv": "https://arxiv.org/abs/2510.02387"
+      "doi": "https://doi.org/10.1038/s41467-025-64511-x"
     }
   },
   {
-    "id": "2024_arxiv_code_transforms",
-    "title": "Don't Transform the Code, Code the Transforms: Towards Precise Code Rewriting using LLMs",
-    "authors": ["C. Cummins", "V. Seeker", "J. Armengol-Estapé", "A.H. Markosyan", "G. Synnaeve", "H. Leather"],
-    "venue": "arXiv",
-    "venueFullName": "arXiv preprint",
+    "id": "2024_tabula_sapiens",
+    "title": "Tabula Sapiens reveals transcription factor expression, senescence effects, and sex-specific features in cell types from 28 human organs and tissues",
+    "authors": ["The Tabula Sapiens Consortium", "S.R. Quake"],
+    "venue": "BioRxiv",
+    "venueFullName": "BioRxiv, In review at Cell",
     "year": 2024,
     "links": {
-      "arxiv": "https://arxiv.org/abs/2410.08806"
+      "biorxiv": "https://doi.org/10.1101/2024.12.03.626516"
     }
   },
   {
-    "id": "2024_arxiv_llm_compiler_meta",
-    "title": "Meta Large Language Model Compiler: Foundation Models of Compiler Optimization",
-    "authors": ["C. Cummins", "V. Seeker", "D. Grubisic", "B. Roziere", "J. Gehring", "G. Synnaeve", "H. Leather"],
-    "venue": "arXiv",
-    "venueFullName": "arXiv preprint",
+    "id": "2024_metformin",
+    "title": "Metformin enhances human oligodendrocyte function by altering metabolism",
+    "authors": ["N.-L. Kazakou", "et al.", "L.A. Seeker", "et al.", "A. Williams"],
+    "venue": "Nature Communications",
+    "venueFullName": "Nature Communications",
     "year": 2024,
     "links": {
-      "arxiv": "https://arxiv.org/abs/2407.02524"
-    }
+      "doi": "https://doi.org/10.1038/s41467-025-63279-4"}
   },
   {
-    "id": "2024_cgo_heureka",
-    "title": "Revealing Compiler Heuristics through Automated Discovery and Optimization",
-    "authors": ["V. Seeker", "C. Cummins", "M. Cole", "B. Franke", "K. Hazelwood", "H. Leather"],
-    "venue": "CGO",
-    "venueFullName": "IEEE/ACM International Symposium on Code Generation and Optimization",
+    "id": "2024_histone",
+    "title": "Single-Nuclei Histone Modification Profiling of the Adult Human Central Nervous System Unveils Epigenetic Memory of Developmental Programs",
+    "authors": ["M. Kabbe", "et al.", "L.A. Seeker", "et al.", "G. Castelo-Branco"],
+    "venue": "BioRxiv",
+    "venueFullName": "BioRxiv, In submission",
     "year": 2024,
-    "award": "Distinguished Paper Award",
     "links": {
-      "preprint": "/files/papers/cgo24_heureka_preprint.pdf",
-      "ieee": "https://ieeexplore.ieee.org/abstract/document/10444847"
+      "biorxiv": "https://www.biorxiv.org/content/10.1101/2024.02.28.582490v1"
     }
   },
   {
-    "id": "2023_arxiv_llm_compiler",
-    "title": "Large Language Models for Compiler Optimization",
-    "authors": ["C. Cummins", "V. Seeker", "D. Grubisic", "M. Elhoushi", "Y. Liang", "B. Roziere", "J. Gehring", "et al."],
-    "venue": "arXiv",
-    "venueFullName": "arXiv preprint",
+    "id": "2024_huntington",
+    "title": "Mapping the glial transcriptome in Huntington's disease using snRNAseq: Selective disruption of glial signatures across brain regions",
+    "authors": ["S.M.K. Bøstrand", "L.A. Seeker", "et al.", "A. Williams"],
+    "venue": "Acta Neuropathologica Communications",
+    "venueFullName": "BioRxiv, accepted in Acta Neuropathologica Communications",
+    "year": 2024,
+    "links": {
+      "biorxiv": "https://doi.org/10.1101/2024.04.15.589512"
+    }
+  },
+  {
+    "id": "2024_cortical_neurons",
+    "title": "Cell type-specific effects of age and sex on human cortical neurons",
+    "authors": ["J.-F. Chien", "et al.", "L.A. Seeker", "et al.", "E.A. Mukamel"],
+    "venue": "Neuron",
+    "venueFullName": "Neuron",
+    "year": 2024,
+    "links": {
+      "doi": "https://doi.org/10.1016/j.neuron.2024.05.013"
+    }
+  },
+  {
+    "id": "2024_soay_sheep",
+    "title": "No Correlative Evidence of Costs of Infection or Immunity on Leucocyte Telomere Length in a Wild Population of Soay Sheep",
+    "authors": ["S. Ravindran", "et al.", "L.A. Seeker", "H. Froy"],
+    "venue": "Proc. R. Soc. B",
+    "venueFullName": "Proceedings of the Royal Society B: Biological Sciences",
+    "year": 2024,
+    "links": {
+      "doi": "https://doi.org/10.1098/rspb.2023.2946"
+    }
+  },
+  {
+    "id": "2023_brain_matters",
+    "title": "Brain matters: unveiling the distinct contributions of region, age, and sex to glia diversity and CNS function",
+    "authors": ["L.A. Seeker", "N. Bestard-Cuche", "S. Jäkel", "N.L. Kazakou", "S. Bostrand", "A. Kilpatrick", "N. Henderson", "C. Vallejos", "G. La Manno", "G. Castelo-Branco", "A. Williams"],
+    "venue": "Acta Neuropathol. Commun.",
+    "venueFullName": "Acta Neuropathologica Communications",
     "year": 2023,
     "links": {
-      "arxiv": "https://arxiv.org/abs/2309.07062"
+      "doi": "https://doi.org/10.1186/s40478-023-01568-z"
     }
   },
   {
-    "id": "2014_iiswc_lagmarking",
-    "title": "Measuring QoE of Interactive Workloads and Characterising Frequency Governors on Mobile Devices",
-    "authors": ["V. Seeker", "P. Petoumenos", "H. Leather", "B. Franke"],
-    "venue": "IISWC",
-    "venueFullName": "IEEE International Symposium on Workload Characterization",
-    "year": 2014,
-    "award": "Best Paper Award",
+    "id": "2022_atp11b",
+    "title": "Loss of the heterogeneous expression of flippase ATP11B leads to cerebral small vessel disease in a normotensive rat model",
+    "authors": ["S. Quick", "et al.", "L.A. Seeker", "et al.", "A. Williams"],
+    "venue": "Acta Neuropathologica",
+    "venueFullName": "Acta Neuropathologica",
+    "year": 2022,
     "links": {
-      "pdf": "/files/papers/2014_IISWC_lagmarking.pdf",
-      "slides": "/files/talks/2014_IISWC.pdf"
+      "doi": "https://doi.org/10.1007/s00401-022-02441-4"
     }
   },
   {
-    "id": "2011_samos_iss_multi",
-    "title": "Scalable Multi-Core Simulation Using Parallel Dynamic Binary Translation",
-    "authors": ["O. Almer", "I. Böhm", "T.J.K. Edler von Koch", "B. Franke", "S. Kyle", "V. Seeker", "C. Thompson", "N. Topham"],
-    "venue": "IC-SAMOS",
-    "venueFullName": "International Conference on Embedded Computer Systems: Architectures, Modelling, and Simulation",
-    "year": 2011,
+    "id": "2022_oligodendroglia",
+    "title": "Oligodendroglia heterogeneity in the human central nervous system",
+    "authors": ["L.A. Seeker", "A. Williams"],
+    "venue": "Acta Neuropathologica",
+    "venueFullName": "Acta Neuropathologica",
+    "year": 2022,
     "links": {
-      "pdf": "/files/papers/2011_SAMOS_iss_multi.pdf"
+      "doi": "https://doi.org/10.1007/s00401-021-02390-4"
+    }
+  },
+  {
+    "id": "2021_female_reproduction",
+    "title": "The Association between Female Reproductive Performance and Leukocyte Telomere Length in Wild Soay Sheep",
+    "authors": ["S. Ravindran", "et al.", "L.A. Seeker", "et al.", "D.H. Nussey"],
+    "venue": "Molecular Ecology",
+    "venueFullName": "Molecular Ecology",
+    "year": 2021,
+    "links": {
+      "doi": "https://doi.org/10.1111/mec.16175"
+    }
+  },
+  {
+    "id": "2021_heritable_telomere",
+    "title": "Heritable variation in telomere length predicts mortality in Soay sheep",
+    "authors": ["H. Froy", "et al.", "L.A. Seeker", "et al.", "D.H. Nussey"],
+    "venue": "PNAS",
+    "venueFullName": "Proceedings of the National Academy of Sciences",
+    "year": 2021,
+    "links": {
+      "doi": "https://doi.org/10.1073/pnas.2020563118"
+    }
+  },
+  {
+    "id": "2021_dairy_cattle_weather",
+    "title": "Telomere attrition rates are associated with weather conditions and predict productive lifespan in dairy cattle",
+    "authors": ["L.A. Seeker", "S.L. Underwood", "R.V. Wilbourn", "J. Dorrens", "H. Froy", "R. Holland", "J.J. Ilska", "A. Psifidi", "A. Bagnall", "B. Whitelaw", "M. Coffey", "G. Banos", "D.H. Nussey"],
+    "venue": "Scientific Reports",
+    "venueFullName": "Scientific Reports",
+    "year": 2021,
+    "links": {
+      "doi": "https://doi.org/10.1038/s41598-021-84984-2"
+    }
+  },
+  {
+    "id": "2020_bat_telomeres",
+    "title": "Telomere shortening correlates with harsh weather conditions in the bat species Myotis myotis",
+    "authors": ["L.A. Seeker"],
+    "venue": "Molecular Ecology",
+    "venueFullName": "Molecular Ecology",
+    "year": 2020,
+    "links": {
+      "doi": "https://doi.org/10.1111/mec.15580"
+    }
+  },
+  {
+    "id": "2019_bovine_genetic",
+    "title": "The Genetic Architecture of Bovine Telomere Length in Early Life and Association With Animal Fitness",
+    "authors": ["J. Ilska-Warner", "et al.", "L.A. Seeker", "et al.", "G. Banos"],
+    "venue": "Frontiers in Genetics",
+    "venueFullName": "Frontiers in Genetics",
+    "year": 2019,
+    "links": {
+      "doi": "https://doi.org/10.3389/fgene.2019.01048"
+    }
+  },
+  {
+    "id": "2019_qpcr_simulation",
+    "title": "Consequences of measurement error in qPCR telomere data: A simulation study",
+    "authors": ["D. Nettle", "L. Seeker", "D. Nussey", "H. Froy", "M. Bateson"],
+    "venue": "PLOS One",
+    "venueFullName": "PLOS One",
+    "year": 2019,
+    "links": {
+      "doi": "https://doi.org/10.1371/journal.pone.0216118"
+    }
+  },
+  {
+    "id": "2018_telomere_dynamics",
+    "title": "Bovine telomere dynamics and the association between telomere length and productive lifespan",
+    "authors": ["L.A. Seeker", "J.J. Ilska", "A. Psifidi", "R.V. Wilbourn", "S.L. Underwood", "J. Fairlie", "et al.", "G. Banos"],
+    "venue": "Scientific Reports",
+    "venueFullName": "Scientific Reports",
+    "year": 2018,
+    "links": {
+      "doi": "https://doi.org/10.1038/s41598-018-31185-z"
+    }
+  },
+  {
+    "id": "2018_longitudinal_telomeres",
+    "title": "Longitudinal changes in telomere length and associated genetic parameters in dairy cattle analysed using random regression models",
+    "authors": ["L.A. Seeker", "J.J. Ilska", "A. Psifidi", "R.V. Wilbourn", "S.L. Underwood", "J. Fairlie", "et al.", "G. Banos"],
+    "venue": "PLOS One",
+    "venueFullName": "PLOS One",
+    "year": 2018,
+    "links": {
+      "doi": "https://doi.org/10.1371/journal.pone.0192864"
+    }
+  },
+  {
+    "id": "2016_method_calibration",
+    "title": "Method Specific Calibration Corrects for DNA Extraction Method Effects on Relative Telomere Length Measurements by Quantitative PCR",
+    "authors": ["L.A. Seeker", "R. Holland", "S. Underwood", "J. Fairlie", "A. Psifidi", "J.J. Ilska", "et al."],
+    "venue": "PLOS One",
+    "venueFullName": "PLOS One",
+    "year": 2016,
+    "links": {
+      "doi": "https://doi.org/10.1371/journal.pone.0164046"
     }
   }
 ]

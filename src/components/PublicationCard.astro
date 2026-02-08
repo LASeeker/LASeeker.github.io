@@ -17,16 +17,18 @@ interface Props {
     ieee?: string;
     acm?: string;
     arxiv?: string;
+    biorxiv?: string;
+    doi?: string;
     slides?: string;
   };
 }
 
 const { title, authors, venue, venueFullName, year, award, links } = Astro.props;
 
-// Format authors, highlighting "V. Seeker"
+// Format authors, highlighting "L.A. Seeker" or "L. Seeker"
 const formatAuthors = (authorList: string[]) => {
   return authorList.map((author) => {
-    if (author.includes('Seeker') || author === 'V. Seeker') {
+    if (author.includes('Seeker') || author === 'L.A. Seeker' || author === 'L. Seeker') {
       return `<strong class="text-slate-900 dark:text-slate-100">${author}</strong>`;
     }
     return author;
@@ -65,7 +67,7 @@ const formatAuthors = (authorList: string[]) => {
   </p>
 
   <!-- Links -->
-  {Object.keys(links).length > 0 && (
+  {links && Object.keys(links).length > 0 && (
     <div class="mt-4 flex flex-wrap gap-2">
       {links.pdf && (
         <a href={links.pdf} target="_blank" rel="noopener noreferrer" class="pub-link">
@@ -83,6 +85,18 @@ const formatAuthors = (authorList: string[]) => {
         <a href={links.arxiv} target="_blank" rel="noopener noreferrer" class="pub-link">
           <ExternalLink class="w-4 h-4" />
           arXiv
+        </a>
+      )}
+      {links.biorxiv && (
+        <a href={links.biorxiv} target="_blank" rel="noopener noreferrer" class="pub-link">
+          <ExternalLink class="w-4 h-4" />
+          bioRxiv
+        </a>
+      )}
+      {links.doi && (
+        <a href={links.doi} target="_blank" rel="noopener noreferrer" class="pub-link">
+          <ExternalLink class="w-4 h-4" />
+          DOI
         </a>
       )}
       {links.ieee && (
